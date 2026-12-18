@@ -2,6 +2,12 @@
   publish = "public"
   functions = "netlify/functions"
 
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
+[functions]
+  included_files = ["app.py"]
+
 [[redirects]]
   from = "/*"
   to = "/.netlify/functions/api/:splat"
