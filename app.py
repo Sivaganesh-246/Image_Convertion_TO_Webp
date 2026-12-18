@@ -13,8 +13,8 @@ from PIL import Image, ImageOps
 MAX_IMAGES = 300
 IMAGE_EXTS = (".png", ".jpg", ".jpeg", ".jpe", ".jfif", ".bmp", ".gif", ".tif", ".tiff",
               ".webp", ".ico", ".ppm", ".pgm", ".pbm", ".tga", ".dds", ".pcx", ".avif")
-MAX_ZIP_MB = int(os.getenv("MAX_ZIP_MB", "6"))
-MAX_UNCOMPRESSED_MB = int(os.getenv("MAX_UNCOMPRESSED_MB", "30"))
+MAX_ZIP_MB = int(os.getenv("MAX_ZIP_MB", "200"))
+MAX_UNCOMPRESSED_MB = int(os.getenv("MAX_UNCOMPRESSED_MB", "500"))
 Image.MAX_IMAGE_PIXELS = 100_000_000
 
 app = Flask(__name__)
