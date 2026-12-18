@@ -9,6 +9,21 @@
   included_files = ["app.py"]
 
 [[redirects]]
+  from = "/"
+  to = "/.netlify/functions/api/"
+  status = 200
+
+[[redirects]]
+  from = "/convert"
+  to = "/.netlify/functions/api/convert"
+  status = 200
+
+[[redirects]]
+  from = "/favicon.ico"
+  to = "/favicon.svg"
+  status = 200
+
+[[redirects]]
   from = "/*"
   to = "/.netlify/functions/api/:splat"
   status = 200

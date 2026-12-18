@@ -142,6 +142,7 @@ def too_large(_):
 PAGE = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>Image to WEBP Converter</title>
 <style>
  body{font-family:system-ui,sans-serif;background:#f4f6fa;margin:0;color:#1c2333}
